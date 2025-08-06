@@ -1,0 +1,600 @@
+{
+  "project_metadata": {
+    "name": "DevPortal Pro - Internal Developer Portal",
+    "description": "A comprehensive Backstage-based internal developer portal for project tracking, employee management, document generation, and company operations",
+    "version": "1.0.0",
+    "framework": "Backstage (CNCF)",
+    "technology_stack": {
+      "frontend": [
+        "React 18+",
+        "TypeScript",
+        "styled-components",
+        "React Hook Form"
+      ],
+      "backend": [
+        "Node.js",
+        "Express.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "deployment": [
+        "Docker",
+        "Kubernetes",
+        "GitHub Actions"
+      ],
+      "testing": [
+        "Jest",
+        "React Testing Library",
+        "Cypress",
+        "Supertest"
+      ],
+      "monitoring": [
+        "Prometheus",
+        "Grafana",
+        "Winston Logger"
+      ]
+    },
+    "team_size": 4,
+    "development_phase": "Active Development",
+    "timeline": "6-9 months"
+  },
+  "ai_development_rules": {
+    "core_principles": [
+      "Follow Backstage plugin architecture patterns exclusively",
+      "Implement TypeScript strict mode with comprehensive type definitions",
+      "Write self-documenting code with clear variable and function names",
+      "Always implement proper error handling with meaningful error messages",
+      "Follow React best practices including hooks, context, and component composition",
+      "Implement comprehensive logging for debugging and monitoring",
+      "Use functional programming principles where applicable",
+      "Optimize for performance and scalability from the start"
+    ],
+    "code_quality_standards": [
+      "Maintain minimum 80% test coverage for all new code",
+      "Use ESLint and Prettier for consistent code formatting",
+      "Implement proper separation of concerns in component architecture",
+      "Follow DRY (Don't Repeat Yourself) principles",
+      "Write meaningful commit messages following conventional commits",
+      "Document all public APIs with JSDoc comments",
+      "Use semantic versioning for all releases",
+      "Implement proper error boundaries in React components"
+    ],
+    "security_requirements": [
+      "Validate all user inputs on both frontend and backend",
+      "Implement proper authentication and authorization for all endpoints",
+      "Use HTTPS for all communications and API calls",
+      "Sanitize all data before database operations",
+      "Implement rate limiting on all API endpoints",
+      "Follow OWASP security guidelines for web applications",
+      "Implement proper session management and token handling",
+      "Log all security-related events for audit purposes"
+    ]
+  },
+  "architectural_guidelines": {
+    "frontend_architecture": [
+      "Use React functional components with hooks exclusively",
+      "Implement Context API for global state management",
+      "Create reusable custom hooks for business logic",
+      "Follow component composition over inheritance",
+      "Implement lazy loading for route-based code splitting",
+      "Use React.memo for performance optimization where needed",
+      "Implement proper prop types and TypeScript interfaces",
+      "Follow container/presentation component pattern"
+    ],
+    "backend_architecture": [
+      "Implement RESTful API design principles",
+      "Use middleware for cross-cutting concerns (auth, logging, validation)",
+      "Implement repository pattern for database operations",
+      "Use dependency injection for better testability",
+      "Implement proper database migrations and seed data",
+      "Use transaction management for data consistency",
+      "Implement caching strategies with Redis",
+      "Follow microservices principles for service separation"
+    ],
+    "database_design": [
+      "Use PostgreSQL with proper indexing strategies",
+      "Implement database migrations for schema changes",
+      "Follow database normalization principles",
+      "Use foreign key constraints for data integrity",
+      "Implement soft deletes for important records",
+      "Use database views for complex queries",
+      "Implement proper backup and recovery strategies",
+      "Monitor database performance and optimize queries"
+    ]
+  },
+  "feature_specific_guidelines": {
+    "project_tracking": {
+      "scope": "Integration with development tools and project visibility",
+      "key_components": [
+        "Project catalog with Backstage software catalog integration",
+        "GitHub/GitLab repository integration for metadata",
+        "TechDocs integration for project documentation",
+        "Metrics dashboard with project health indicators",
+        "Team allocation and resource management interface"
+      ],
+      "implementation_rules": [
+        "Use Backstage catalog API for project metadata management",
+        "Implement read-only integration with GitHub/GitLab APIs",
+        "Cache external API responses to improve performance",
+        "Provide real-time updates using WebSocket connections",
+        "Implement proper error handling for external service failures"
+      ],
+      "restrictions": [
+        "No direct write access to code repositories",
+        "No modification of external project management tools",
+        "Read-only access to CI/CD pipeline information",
+        "Respect rate limits of external APIs"
+      ]
+    },
+    "employee_management": {
+      "scope": "HR processes, employee data, and compliance management",
+      "key_components": [
+        "Employee directory with profile management",
+        "Leave management system with approval workflows",
+        "Performance tracking and review cycles",
+        "Skill matrix and competency management",
+        "Onboarding/offboarding workflow automation"
+      ],
+      "implementation_rules": [
+        "Implement strict role-based access control (RBAC)",
+        "Encrypt all personally identifiable information (PII)",
+        "Implement audit trails for all data modifications",
+        "Use secure password hashing for authentication",
+        "Implement data retention policies and cleanup processes"
+      ],
+      "restrictions": [
+        "PII data must be encrypted at rest and in transit",
+        "Access to employee data requires proper authorization",
+        "All modifications must be logged for audit purposes",
+        "Comply with GDPR and local privacy regulations",
+        "Implement data anonymization for analytics"
+      ]
+    },
+    "document_generation": {
+      "scope": "Template-based document creation and management",
+      "key_components": [
+        "Template engine with dynamic content replacement",
+        "PDF generation service with custom styling",
+        "Digital signature integration",
+        "Document version control and history",
+        "Multi-format export capabilities (PDF, Word, HTML)"
+      ],
+      "implementation_rules": [
+        "Use template engines like Handlebars or Mustache",
+        "Implement server-side PDF generation for security",
+        "Store templates in version control system",
+        "Implement template validation and testing",
+        "Use cloud storage for generated document storage"
+      ],
+      "restrictions": [
+        "Templates must undergo approval process before deployment",
+        "Generated documents must maintain legal compliance",
+        "Document storage must be secure and backed up",
+        "Template modifications require version tracking",
+        "Generated documents must be immutable once signed"
+      ]
+    },
+    "company_documents": {
+      "scope": "Business document creation and brand management",
+      "key_components": [
+        "Letterhead designer with brand asset integration",
+        "Invoice generation with calculation engine",
+        "Document approval workflows",
+        "Brand asset management system",
+        "Document archive and retrieval system"
+      ],
+      "implementation_rules": [
+        "Enforce brand guidelines in all generated documents",
+        "Implement calculation validation for financial documents",
+        "Use workflow engines for approval processes",
+        "Implement document search with full-text indexing",
+        "Store brand assets in CDN for performance"
+      ],
+      "restrictions": [
+        "Financial documents require additional security measures",
+        "Brand assets must maintain consistency across all uses",
+        "Approval workflows must be configurable and auditable",
+        "Document retention must comply with business regulations",
+        "Version control must track all document modifications"
+      ]
+    }
+  },
+  "design_system_specification": {
+    "color_palette": {
+      "primary_colors": {
+        "brand_blue": {
+          "hex": "#2563EB",
+          "usage": "Primary actions, links, focus states",
+          "accessibility": "AA compliant contrast ratios"
+        },
+        "brand_purple": {
+          "hex": "#7C3AED",
+          "usage": "Secondary actions, highlights, accents",
+          "accessibility": "AA compliant contrast ratios"
+        }
+      },
+      "semantic_colors": {
+        "success": {
+          "hex": "#059669",
+          "usage": "Success messages, confirmations, completed states"
+        },
+        "warning": {
+          "hex": "#D97706",
+          "usage": "Warning messages, caution states, pending actions"
+        },
+        "error": {
+          "hex": "#DC2626",
+          "usage": "Error messages, validation errors, critical alerts"
+        },
+        "info": {
+          "hex": "#0891B2",
+          "usage": "Informational messages, tips, neutral notifications"
+        }
+      },
+      "neutral_palette": {
+        "white": "#FFFFFF",
+        "gray_50": "#F9FAFB",
+        "gray_100": "#F3F4F6",
+        "gray_200": "#E5E7EB",
+        "gray_300": "#D1D5DB",
+        "gray_400": "#9CA3AF",
+        "gray_500": "#6B7280",
+        "gray_600": "#374151",
+        "gray_700": "#1F2937",
+        "gray_800": "#111827",
+        "black": "#000000"
+      }
+    },
+    "typography": {
+      "font_families": {
+        "primary": {
+          "name": "Inter",
+          "fallback": "system-ui, -apple-system, sans-serif",
+          "usage": "Body text, headings, UI elements",
+          "weights": [
+            400,
+            500,
+            600,
+            700
+          ],
+          "source": "Google Fonts"
+        },
+        "monospace": {
+          "name": "JetBrains Mono",
+          "fallback": "Consolas, Monaco, monospace",
+          "usage": "Code blocks, technical content, API responses",
+          "weights": [
+            400,
+            500,
+            700
+          ],
+          "source": "Google Fonts"
+        }
+      },
+      "scale": {
+        "xs": "0.75rem",
+        "sm": "0.875rem",
+        "base": "1rem",
+        "lg": "1.125rem",
+        "xl": "1.25rem",
+        "2xl": "1.5rem",
+        "3xl": "1.875rem",
+        "4xl": "2.25rem",
+        "5xl": "3rem"
+      },
+      "line_heights": {
+        "tight": 1.25,
+        "normal": 1.5,
+        "relaxed": 1.75
+      }
+    },
+    "spacing_system": {
+      "base_unit": "0.25rem",
+      "scale": {
+        "0": "0",
+        "1": "0.25rem",
+        "2": "0.5rem",
+        "3": "0.75rem",
+        "4": "1rem",
+        "5": "1.25rem",
+        "6": "1.5rem",
+        "8": "2rem",
+        "10": "2.5rem",
+        "12": "3rem",
+        "16": "4rem",
+        "20": "5rem",
+        "24": "6rem"
+      }
+    },
+    "component_specifications": {
+      "buttons": {
+        "variants": [
+          "primary",
+          "secondary",
+          "outline",
+          "ghost",
+          "danger"
+        ],
+        "sizes": [
+          "sm",
+          "md",
+          "lg"
+        ],
+        "states": [
+          "default",
+          "hover",
+          "active",
+          "disabled",
+          "loading"
+        ],
+        "requirements": [
+          "Minimum 44px touch target for accessibility",
+          "Clear focus indicators for keyboard navigation",
+          "Loading states with spinners for async actions",
+          "Consistent padding and typography across variants"
+        ]
+      },
+      "forms": {
+        "input_types": [
+          "text",
+          "email",
+          "password",
+          "number",
+          "textarea",
+          "select",
+          "checkbox",
+          "radio"
+        ],
+        "validation": [
+          "required",
+          "email",
+          "minLength",
+          "maxLength",
+          "pattern"
+        ],
+        "states": [
+          "default",
+          "focus",
+          "error",
+          "disabled",
+          "success"
+        ],
+        "requirements": [
+          "Clear error messages with icons",
+          "Proper labeling for screen readers",
+          "Real-time validation feedback",
+          "Consistent styling across all input types"
+        ]
+      },
+      "navigation": {
+        "types": [
+          "primary_nav",
+          "breadcrumbs",
+          "pagination",
+          "tabs"
+        ],
+        "requirements": [
+          "Follow Backstage navigation patterns",
+          "Support keyboard navigation",
+          "Clear active and hover states",
+          "Responsive behavior on mobile devices"
+        ]
+      }
+    }
+  },
+  "animation_guidelines": {
+    "timing_functions": {
+      "easing_curves": {
+        "ease_in": "cubic-bezier(0.4, 0, 1, 1)",
+        "ease_out": "cubic-bezier(0, 0, 0.2, 1)",
+        "ease_in_out": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "spring": "cubic-bezier(0.175, 0.885, 0.32, 1.275)"
+      },
+      "durations": {
+        "fast": "150ms",
+        "normal": "300ms",
+        "slow": "500ms",
+        "extra_slow": "750ms"
+      }
+    },
+    "animation_types": {
+      "micro_interactions": [
+        {
+          "type": "button_hover",
+          "description": "Subtle scale or color change on button hover",
+          "duration": "150ms",
+          "easing": "ease_out"
+        },
+        {
+          "type": "form_validation",
+          "description": "Gentle shake animation for form errors",
+          "duration": "300ms",
+          "easing": "ease_in_out"
+        },
+        {
+          "type": "loading_spinner",
+          "description": "Smooth rotation for loading indicators",
+          "duration": "1000ms",
+          "easing": "linear"
+        },
+        {
+          "type": "tooltip_fade",
+          "description": "Fade in/out for tooltips and notifications",
+          "duration": "200ms",
+          "easing": "ease_out"
+        }
+      ],
+      "page_transitions": [
+        {
+          "type": "slide_in",
+          "description": "New pages slide in from right",
+          "duration": "300ms",
+          "easing": "ease_out"
+        },
+        {
+          "type": "modal_fade",
+          "description": "Modals fade in with backdrop",
+          "duration": "250ms",
+          "easing": "ease_out"
+        }
+      ],
+      "data_visualization": [
+        {
+          "type": "chart_reveal",
+          "description": "Charts animate in progressively",
+          "duration": "750ms",
+          "easing": "ease_out"
+        },
+        {
+          "type": "counter_animation",
+          "description": "Numbers count up to final value",
+          "duration": "500ms",
+          "easing": "ease_out"
+        }
+      ]
+    },
+    "implementation_rules": [
+      "Use CSS transforms over changing layout properties",
+      "Implement prefers-reduced-motion media query support",
+      "Keep animations under 500ms for better perceived performance",
+      "Use RequestAnimationFrame for JavaScript animations",
+      "Implement proper cleanup for component unmounting",
+      "Test animations on low-end devices for performance",
+      "Provide option to disable animations in user preferences",
+      "Use hardware acceleration (will-change) sparingly"
+    ]
+  },
+  "development_workflow": {
+    "git_conventions": {
+      "branch_naming": {
+        "feature": "feature/[module]-[brief-description]",
+        "bugfix": "bugfix/[issue-number]-[description]",
+        "hotfix": "hotfix/[critical-issue-description]",
+        "release": "release/v[major.minor.patch]"
+      },
+      "commit_message_format": {
+        "structure": "type(scope): description",
+        "types": [
+          "feat",
+          "fix",
+          "docs",
+          "style",
+          "refactor",
+          "test",
+          "chore"
+        ],
+        "examples": [
+          "feat(employee): add leave request functionality",
+          "fix(auth): resolve token expiration issue",
+          "docs(api): update endpoint documentation",
+          "test(project): add integration tests for dashboard"
+        ]
+      }
+    },
+    "code_review_process": [
+      "All pull requests require minimum 2 approvals",
+      "Review checklist includes functionality, performance, security",
+      "Automated tests must pass before review",
+      "Code coverage must not decrease",
+      "Documentation must be updated for new features",
+      "UI changes require design approval",
+      "Breaking changes require team discussion",
+      "Performance impact must be considered for large changes"
+    ],
+    "testing_strategy": {
+      "unit_tests": [
+        "Test all utility functions and business logic",
+        "Mock external dependencies appropriately",
+        "Aim for 80% or higher code coverage",
+        "Use descriptive test names that explain the scenario",
+        "Group related tests using describe blocks",
+        "Test both happy path and error scenarios"
+      ],
+      "integration_tests": [
+        "Test API endpoints with real database connections",
+        "Test authentication and authorization flows",
+        "Test external service integrations",
+        "Test database migrations and rollbacks",
+        "Test file upload and processing workflows"
+      ],
+      "end_to_end_tests": [
+        "Test critical user journeys",
+        "Test responsive design on multiple screen sizes",
+        "Test accessibility with screen readers",
+        "Test performance under load",
+        "Test cross-browser compatibility"
+      ]
+    }
+  },
+  "ai_collaboration_protocols": {
+    "individual_ai_usage": [
+      "Each team member uses AI tools for their specific domain expertise",
+      "AI-generated code must always be reviewed by human developers",
+      "Follow established patterns and conventions, don't let AI create new ones",
+      "Use AI for boilerplate generation but customize for specific needs",
+      "AI suggestions should enhance productivity, not replace critical thinking",
+      "Document any AI tools used in the development process"
+    ],
+    "conflict_prevention": [
+      "Always work on designated feature branches",
+      "Communicate changes that might affect other team members",
+      "Use AI to generate code within assigned module boundaries only",
+      "Review AI-generated code for consistency with existing codebase",
+      "Coordinate with team on shared components and utilities",
+      "Regular integration testing to catch conflicts early"
+    ],
+    "quality_assurance": [
+      "AI-generated code must include comprehensive tests",
+      "All code must pass existing linting and formatting rules",
+      "Performance implications of AI suggestions must be evaluated",
+      "Security review required for AI-generated authentication/authorization code",
+      "Documentation must be updated for AI-assisted features",
+      "Regular code review sessions to maintain consistency"
+    ]
+  },
+  "performance_optimization": {
+    "frontend_optimization": [
+      "Implement code splitting at route level",
+      "Use React.lazy for component lazy loading",
+      "Optimize images with WebP format and responsive sizing",
+      "Implement virtual scrolling for large data lists",
+      "Use memo and useMemo for expensive calculations",
+      "Minimize bundle size with tree shaking",
+      "Implement service worker for offline functionality",
+      "Use CDN for static assets and font delivery"
+    ],
+    "backend_optimization": [
+      "Implement database query optimization and indexing",
+      "Use Redis caching for frequently accessed data",
+      "Implement API response caching with appropriate TTL",
+      "Use connection pooling for database connections",
+      "Implement rate limiting to prevent abuse",
+      "Optimize file uploads with streaming and compression",
+      "Use background jobs for heavy processing tasks",
+      "Implement monitoring and alerting for performance metrics"
+    ]
+  },
+  "deployment_and_monitoring": {
+    "deployment_strategy": [
+      "Use Docker containers for consistent environments",
+      "Implement blue-green deployment for zero downtime",
+      "Use Kubernetes for orchestration and scaling",
+      "Implement health checks and readiness probes",
+      "Use environment-specific configuration files",
+      "Implement database migration pipelines",
+      "Use secrets management for sensitive configuration",
+      "Implement automated rollback on deployment failures"
+    ],
+    "monitoring_requirements": [
+      "Implement application performance monitoring (APM)",
+      "Set up log aggregation with structured logging",
+      "Monitor database performance and slow queries",
+      "Track user engagement and feature usage analytics",
+      "Implement error tracking and alerting",
+      "Monitor system resources and scaling triggers",
+      "Set up uptime monitoring and health checks",
+      "Implement security monitoring and audit logging"
+    ]
+  }
+}
