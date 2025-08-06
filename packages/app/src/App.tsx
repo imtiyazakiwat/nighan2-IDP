@@ -24,6 +24,8 @@ import { apis } from './apis';
 import { entityPage } from './components/catalog/EntityPage';
 import { searchPage } from './components/search/SearchPage';
 import { Root } from './components/Root';
+import { theme } from './styles/theme';
+import './styles/global-styles.css';
 
 import {
   AlertDisplay,
